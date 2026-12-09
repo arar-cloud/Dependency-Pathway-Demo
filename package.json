@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "express": "4.18.2",
-    "lodash": "4.17.20",
+    "lodash": "4.18.1",
     "minimist": "1.2.6",
     "qs": "6.11.0",
     "semver": "7.5.1"
