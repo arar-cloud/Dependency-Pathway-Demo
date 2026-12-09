@@ -23,5 +23,11 @@
     "@types/qs": "^6.9.16",
     "@types/semver": "^7.5.8",
     "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "express": {
+      "path-to-regexp": "^0.1.12",
+      "body-parser": "^1.20.9"
+    }
   }
 }
